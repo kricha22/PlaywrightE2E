@@ -12,7 +12,7 @@ public class HomepageTests extends BaseTest {
     @Test
     public void validateUpdatePreference() {
         homePage.updateDiningChoice();
-        System.out.println("abc");
+        System.out.println("abcgfd");
         Assert.assertEquals(homePage.getDiningChoice(), "FIRST SEATING | Registered preference");
     }
 }
